@@ -11089,3 +11089,41 @@ Entries:
       message: MedicalEngi combined skills no longer use debug values
   id: 1410
   time: '2026-12-14T11:56:31.0000000+00:00'
+- author: TheGoatSinofIust
+  changes:
+    - type: Add
+      message: added 6 new foldable chairs!
+    - type: Add
+      message: added chairs as selectable trinkets.
+  id: 1411
+  time: '2026-12-14T17:54:28.0000000+00:00'
+- author: ggrab41
+  changes:
+    - type: Fix
+      message: >-
+        Fixed Bagel atmos being spaced roundstart and having distro mix in every
+        miner.
+  id: 1412
+  time: '2026-12-14T17:58:35.0000000+00:00'
+- author: izzwu
+  changes:
+    - type: Add
+      message: There is now a guidebook entry for the skills system.
+  id: 1413
+  time: '2026-12-14T19:12:44.0000000+00:00'
+- author: asterisksoda
+  changes:
+    - type: Add
+      message: >-
+        Harpies can now make feroxi sounds. This affects screaming, crying,
+        chirping, and squeaking.
+  id: 1414
+  time: '2026-12-14T19:18:27.0000000+00:00'
+- author: nazulinnn
+  changes:
+    - type: Fix
+      message: >-
+        Wrestlers are now confident enough to dropkick again. Hold Space
+        (rebindable) and shove someone while running.
+  id: 1415
+  time: '2026-12-14T20:36:37.0000000+00:00'
