@@ -38,7 +38,7 @@
   - type: StationEvent
     earliestStart: 15
     minimumPlayers: 15
-    weight: 4 # Omu, DV has this at 6
+    weight: 0 # Omu, DV has this at 6 #boounker
     eventType: Neutral
     # startAnnouncement: cosmiccult-announce-tier2-warning #omu start
     # startAnnouncementColor: "#cae8e8"

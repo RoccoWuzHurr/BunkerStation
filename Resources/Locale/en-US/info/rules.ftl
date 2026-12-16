@@ -10,8 +10,8 @@
 
 # Rules
 
-ui-rules-header = OmuStation Official Server Rules
-ui-rules-header-rp = OmuStation Roleplay Official Server Rules
+ui-rules-header = BunkerStation Official Server Rules
+ui-rules-header-rp = BunkerStation Roleplay Official Server Rules
 ui-rules-accept = I have read and agree to follow the rules. (I also give up my soul to the mother of all omelettes and kira)
 ui-rules-wait = The accept button will be enabled after {$time} seconds.
 

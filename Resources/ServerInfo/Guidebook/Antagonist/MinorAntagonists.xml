@@ -17,7 +17,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 They have no special abilities, but are identical in appearance, DNA, fingerprints, clothing, equipment and IDs, making it hard to figure out who is the original and who is the clone... unless you know your fellow crewmembers well!
 
-  # Revenant
+<!--  # Revenant
 
   <Box>
     <GuideEntityEmbed Entity="MobRevenant"/>
@@ -29,7 +29,7 @@ They have no special abilities, but are identical in appearance, DNA, fingerprin
   - To gain essence you first [bold]inspect[/bold] various souls for their worth. More worthy souls grant more essence. Then you must [bold]siphon[/bold] it either when the victim is crit, dead or asleep. All of this is done with [color=yellow][bold][keybind="Use"][/bold][/color].
   - [bold]Stolen essence[/bold] is used to purchase new abilities to incapacitate the crew easier.
   - You are [bold]vulnerable[/bold] to attacks when you siphon a soul or use an ability. You can tell when you are vulnerable when you have a [color=#8f63e6][italic]Corporeal[/italic][/color] status effect.
-
+-->
   # Rat King
 
   <Box>

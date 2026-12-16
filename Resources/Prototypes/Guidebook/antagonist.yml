@@ -7,70 +7,70 @@
   priority: 10 # Omu, move this down to the bottom of Station and Shifts
   children:
   - Traitors
-  - CorporateAgents # Goobstation - Corporate Agents
-  - Conspirators # Harmony
-  - Changelings # Goobstation - changelings
-  - Heretics # Goobstation - heretics
-  - Blob # Goobstation - Blob
-  - Wizard # Goobstation - Wizard
-  - NTAgent # DeltaV - Internal Affairs Agent
-  - CosmicCult # DeltaV - Cosmic Cult
-  - CosmicColossus # DeltaV - Entropic Colossus
-  - NuclearOperatives
-  - Zombies
-  - Revolutionaries
-  - Xenoborgs
+#  - CorporateAgents # Goobstation - Corporate Agents
+#  - Conspirators # Harmony
+#  - Changelings # Goobstation - changelings
+#  - Heretics # Goobstation - heretics
+#  - Blob # Goobstation - Blob
+#  - Wizard # Goobstation - Wizard
+#  - NTAgent # DeltaV - Internal Affairs Agent
+#  - CosmicCult # DeltaV - Cosmic Cult
+#  - CosmicColossus # DeltaV - Entropic Colossus
+#  - NuclearOperatives
+#  - Zombies
+#  - Revolutionaries
+#  - Xenoborgs
   - MinorAntagonists
-  - SpaceNinja
-  - Thieves
-  - Abductors # Shitmed - Abductors
-  - Bingle # Goob content
-  - Devil # Goob content
-  - Shadowlings # Einstein Engines - Shadowlings
-  - SlaughterDemon # Goob content
-  - Xenomorphs # WD - Xenomorphs
-  - Wraith
-  - Slasher # Goob content
-  - GangWars # Goob content
-  - Letoferol # Mono content
-  - CorticalBorerGuide # Mono
-  - SELFAgent # Starlight
-  - MirrorMaiden #Omu
+#  - SpaceNinja
+#  - Thieves
+#  - Abductors # Shitmed - Abductors
+#  - Bingle # Goob content
+#  - Devil # Goob content
+#  - Shadowlings # Einstein Engines - Shadowlings
+#  - SlaughterDemon # Goob content
+#  - Xenomorphs # WD - Xenomorphs
+#  - Wraith
+#  - Slasher # Goob content
+#  - GangWars # Goob content
+#  - Letoferol # Mono content
+#  - CorticalBorerGuide # Mono
+#  - SELFAgent # Starlight
+#  - MirrorMaiden #Omu
 
 - type: guideEntry
   id: Traitors
   name: guide-entry-traitors
   text: "/ServerInfo/Guidebook/Antagonist/Traitors.xml"
 
-- type: guideEntry
-  id: NuclearOperatives
-  name: guide-entry-nuclear-operatives
-  text: "/ServerInfo/Guidebook/Antagonist/Nuclear Operatives.xml"
-
-- type: guideEntry
-  id: Zombies
-  name: guide-entry-zombies
-  text: "/ServerInfo/Guidebook/Antagonist/Zombies.xml"
-
-- type: guideEntry
-  id: Revolutionaries
-  name: guide-entry-revolutionaries
-  text: "/ServerInfo/_Omu/Guidebook/Antagonist/Revolutionaries.xml" # Omu
+#- type: guideEntry
+#  id: NuclearOperatives
+#  name: guide-entry-nuclear-operatives
+#  text: "/ServerInfo/Guidebook/Antagonist/Nuclear Operatives.xml"
+#
+#- type: guideEntry
+#  id: Zombies
+#  name: guide-entry-zombies
+#  text: "/ServerInfo/Guidebook/Antagonist/Zombies.xml"
+#
+#- type: guideEntry
+#  id: Revolutionaries
+#  name: guide-entry-revolutionaries
+#  text: "/ServerInfo/_Omu/Guidebook/Antagonist/Revolutionaries.xml" # Omu
 
 - type: guideEntry
   id: MinorAntagonists
   name: guide-entry-minor-antagonists
   text: "/ServerInfo/Guidebook/Antagonist/MinorAntagonists.xml"
 
-- type: guideEntry
-  id: SpaceNinja
-  name: guide-entry-space-ninja
-  text: "/ServerInfo/Guidebook/Antagonist/SpaceNinja.xml"
-
-- type: guideEntry
-  id: Thieves
-  name: guide-entry-thieves
-  text: "/ServerInfo/Guidebook/Antagonist/Thieves.xml"
+#- type: guideEntry
+#  id: SpaceNinja
+#  name: guide-entry-space-ninja
+#  text: "/ServerInfo/Guidebook/Antagonist/SpaceNinja.xml"
+#
+#- type: guideEntry
+#  id: Thieves
+#  name: guide-entry-thieves
+#  text: "/ServerInfo/Guidebook/Antagonist/Thieves.xml"
 
 # Goobwizard
 #- type: guideEntry
@@ -78,12 +78,12 @@
 #  name: guide-entry-wizard
 #  text: "/ServerInfo/Guidebook/Antagonist/Wizard.xml"
 
-- type: guideEntry
-  id: Xenoborgs
-  name: guide-entry-xenoborgs
-  text: "/ServerInfo/Guidebook/Antagonist/Xenoborgs.xml"
-
-- type: guideEntry
-  id: Conspirators
-  name: guide-entry-conspirators
-  text: "/ServerInfo/_Harmony/Guidebook/Antagonist/Conspirators.xml"
+#- type: guideEntry
+#  id: Xenoborgs
+#  name: guide-entry-xenoborgs
+#  text: "/ServerInfo/Guidebook/Antagonist/Xenoborgs.xml"
+#
+#- type: guideEntry
+#  id: Conspirators
+#  name: guide-entry-conspirators
+#  text: "/ServerInfo/_Harmony/Guidebook/Antagonist/Conspirators.xml"

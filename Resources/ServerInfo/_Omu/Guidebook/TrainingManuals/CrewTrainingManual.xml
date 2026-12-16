@@ -1,6 +1,5 @@
 <Document>
   # NT OFFICIAL SAFETY MANUAL
-  ## SECTOR APPALIA MAJORIS
 
   The following document serves to provide you with extensive knowledge on the workplace hazards that you may or may not encounter during your time with Nanotrasen (NT). This knowledge includes both categorization of hazards as well as expected crew member responses to these emergency situations.
 
@@ -8,7 +7,7 @@
 
   Should your job necessitate it, you will find further information attached to this general manual.
 
-  <Box>[italic]If you are unable to follow or understand the guidelines outlined in this document, please ask your [color=#1b67a5][bolditalic]Nanotrasen Representative[/bolditalic][/color] for guidance.[/italic]</Box>
+  <!-- <Box>[italic]If you are unable to follow or understand the guidelines outlined in this document, please ask your [color=#1b67a5][bolditalic]Nanotrasen Representative[/bolditalic][/color] for guidance.[/italic]</Box> -->
 
   ## Key Points
 
@@ -35,6 +34,9 @@
   - Illegally purchased firearms of varying calibers.
   - Highly armored EVA gear bearing a red-and-black coloration, usually with green visors.
   - Explosive devices and/or chemical weaponry.
+
+  ###NOTE:
+  ## The following threats seem to remain inactive in this sector. Should this change in the future, This manual will be updated accordingly.
 
   ### The Silicon Engine Liberation Front
 

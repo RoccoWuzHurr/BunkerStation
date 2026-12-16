@@ -1,13 +1,13 @@
 <Document>
-  # Roleplay Rule 8 - The Metashield
+  # Roleplay Rule 3 - The Metashield
 
   The "metashield" protects antagonist information from being widely known by characters who don't need to know it. This is so antagonists can have the chance to build up and so roleplay can naturally occur around finding out about them. Although [textlink="persistent character information" link="RuleMetagameOverview"] may bypass some of these protections, you’re expected to use your character’s knowledge for good roleplay, not to take down antagonists before they can create an interesting story.
 
   [bold]Any antagonist that is not listed in your respective training manual is to be interpreted as something you do NOT know.[/bold] But in general, antagonist capabilities and tools are not known by the crew. Refer to the appropriate training manual below to know what is typically known by your role.
 
   If you yourself are an antagonist, you will obviously know that you (and others like you) exist. Otherwise, you only have access to the appropriate training manual for your role.
-  - If you’re a non-crew humanoid antagonist that doesn’t have a role on-station, such as a [textlink="Nuclear Operative" link="NuclearOperatives"] or a [textlink="Wizard" link="Wizard"], you know about the information in the [textlink="Crew Training Manual" link="CrewTrainingManual"] and the [textlink="Classified Training Manual." link="ClassifiedTrainingManual"]
-  - Non-humanoid antagonists (such as the [textlink="Rat King" link="MinorAntagonists"], [textlink="Space Dragons" link="MinorAntagonists"], and [textlink="Xenoborgs" link="Xenoborgs"]) do not get access to the manuals’ knowledge.
+  <!--- If you’re a non-crew humanoid antagonist that doesn’t have a role on-station, such as a [textlink="Nuclear Operative" link="NuclearOperatives"] or a [textlink="Wizard" link="Wizard"], you know about the information in the [textlink="Crew Training Manual" link="CrewTrainingManual"] and the [textlink="Classified Training Manual." link="ClassifiedTrainingManual"]
+  - Non-humanoid antagonists (such as the [textlink="Rat King" link="MinorAntagonists"], [textlink="Space Dragons" link="MinorAntagonists"], and [textlink="Xenoborgs" link="Xenoborgs"]) do not get access to the manuals’ knowledge. -->
 
   <Box>If you are a [textlink="Traitor" link="Traitors"] or other Syndicate member, you will also know about the [textlink="Gorlex Marauders" link="NuclearOperatives"] and their type of work. You should only help them if you have the objective "die a glorious death."</Box>
 
@@ -47,9 +47,9 @@
   ### Optional Job Knowledge
 
   Though not included in the manuals, some information could be gained from prior employment experience. If you are one of these roles mentioned below, it’s up to you whether or not your character will know that information. (It may be more fun to not know.)
-  - [color=#388c34][bold]Librarians[/bold][/color] may know about the Wizard Federation and what typical Wizards look like, if they're a nerd or superstitiously inclined.
-  - [color=#cc74fc]Science[/color] personnel may know the basic features of [textlink="Xenomorphs" link="Xenomorphs"], such as the fact they reproduce through a parasitic facehugger, [bold]but they will not know specific castes[/bold].
+ <!-- - [color=#388c34][bold]Librarians[/bold][/color] may know about the Wizard Federation and what typical Wizards look like, if they're a nerd or superstitiously inclined.
+  - [color=#cc74fc]Science[/color] personnel may know the basic features of [textlink="Xenomorphs" link="Xenomorphs"], such as the fact they reproduce through a parasitic facehugger, [bold]but they will not know specific castes[/bold]. -->
   - [color=#388c34][bold]Chefs[/bold][/color] may have seen a [textlink="large hyperintelligent rodent" link="MinorAntagonists"] attempt to establish itself via consuming large quantities of their food to raise a swarm of rats.
-  - The [color=#1b67a5][bold]Head of Security[/bold][/color], the [color=#ba292c][bold]Warden[/bold][/color], or the [color=#ba292c][bold]Sergeant[/bold][/color] may know of the intricacies of [color=#ff0000]Syndicate[/color] weapory, such as their names and functions. (This specific knowledge should be reserved for true gun fanatics.)
+  - The [color=#1b67a5][bold]Head of Security[/bold][/color], the [color=#ba292c][bold]Warden[/bold][/color]<!-- , or the [color=#ba292c][bold]Sergeant[/bold][/color]--> may know of the intricacies of [color=#ff0000]Syndicate[/color] weapory, such as their names and functions. (This specific knowledge should be reserved for true gun fanatics.)
 
 </Document>
